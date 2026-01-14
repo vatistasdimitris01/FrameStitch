@@ -1,0 +1,5 @@
+{
+  "name": "FrameStitch",
+  "description": "A powerful, client-side tool to stitch multiple images into video or GIF animations. Control frame rates, reorder images, and export directly from your browser without any server-side processing.",
+  "requestFramePermissions": []
+}
